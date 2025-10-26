@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Nhân viên - Quản lý phòng</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div id="login-section">
+    <h2>Đăng nhập nhân viên</h2>
+    <input type="password" id="adminPassword" placeholder="Nhập mật khẩu">
+    <button onclick="checkPassword()">Đăng nhập</button>
+    <p id="error-message"></p>
+    <a href="index.html" class="btn">Quay lại</a>
+  </div>
+
+  <div id="admin-section" style="display:none;">
+    <h1>Chào mừng nhân viên!</h1>
+    <button onclick="logout()">Đăng xuất</button>
+
+    <h3>Danh sách phòng</h3>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Tên phòng</th>
+          <th>Giá</th>
+          <th>Trạng thái</th>
+          <th>Hành động</th>
+        </tr>
+      </thead>
+      <tbody id="roomList"></tbody>
+    </table>
+
+    <h3>Thêm phòng mới</h3>
+    <input type="text" id="roomName" placeholder="Tên phòng">
+    <input type="number" id="roomPrice" placeholder="Giá (VND)">
+    <select id="roomStatus">
+      <option value="Trống">Trống</option>
+      <option value="Đã đặt">Đã đặt</option>
+    </select>
+    <button onclick="addRoom()">Thêm phòng</button>
+  </div>
+</body>
+</html>
